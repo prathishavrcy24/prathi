@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathisha V R | Cyber Security</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #444;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.8;
+      letter-spacing: 1px;
+    }
+
+    /* ---------- NAV ---------- */
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(0, 0, 0, 0.9);
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 500;
+      opacity: 0.7;
+    }
+
+    nav a:hover {
+      opacity: 1;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      max-width: 1100px;
+      margin: 90px auto;
+      padding: 0 20px;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      font-weight: 600;
+    }
+
+    /* ---------- CARD ---------- */
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      padding: 40px;
+      border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      line-height: 1.8;
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+    }
+
+    .skill {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 22px;
+      border-radius: 14px;
+      text-align: center;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: transform 0.3s;
+    }
+
+    .skill:hover {
+      transform: translateY(-8px);
+    }
+
+    /* ---------- CERTIFICATIONS ---------- */
+    .certifications {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .cert {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 28px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      line-height: 1.6;
+    }
+
+    .cert h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .cert p {
+      font-size: 0.9rem;
+      opacity: 0.75;
+    }
+
+    .cert a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 22px;
+      border: 1px solid #fff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 25px;
+      font-size: 0.85rem;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .cert a:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 15px;
+      padding: 14px 34px;
+      border: 1px solid #fff;
+      color: #fff;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .contact a:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      opacity: 0.6;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <img src="profile.jpeg" alt="Prathisha V R">
+    <h1>Prathisha V R</h1>
+    <p>B.Tech CSE • Cyber Security Enthusiast|Aspiring Ethical Hacker</p>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am a second-year <strong>B.Tech Computer Science Engineering student specializing in Cyber Security</strong>
+        at <strong>Jyothi Engineering College, Thrissur</strong>, affiliated with
+        <strong>APJ Abdul Kalam Technological University</strong>.
+        <br><br>
+        My interests include <strong>ethical hacking, networking, Linux systems, and cyber defense</strong>.
+        I enjoy analyzing how attacks happen in real-world scenarios and learning how to secure systems effectively.
+        <br><br>
+        I am continuously strengthening my technical foundation to pursue a career in cyber security.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">Python</div>
+      <div class="skill">C++</div>
+      <div class="skill">HTML & CSS</div>
+      <div class="skill">Shell Scripting</div>
+      <div class="skill">Debugging</div>
+      <div class="skill">Cyber Security Basics</div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certifications">
+
+      <div class="cert">
+        <h3>Python Programming</h3>
+        <p>Internshala</p>
+        <a href="Python.jpeg" target="_blank">View Certificate</a>
+      </div>
+
+      <div class="cert">
+        <h3>IMS Cloud Security</h3>
+        <p>KGISL Microcollege</p>
+        <a href="Cloud-Security.pdf" target="_blank">View Certificate</a>
+      </div>
+
+      <div class="cert">
+        <h3>Introduction to Cyber Security</h3>
+        <p>Cisco Networking Academy</p>
+        <a href="certificates/cisco-cybersecurity.pdf" target="_blank">View Certificate</a>
+      </div>
+
+      
+      <div class="cert">
+        <h3>NPTEL Online Certification</h3>
+        <p>Ethical Hacking</p>
+        <a href="Nptel.pdf" target="_blank">View Certificate</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <a href="mailto:prathishavr@gmail.com">Email</a>
+    <a href="https://github.com/pratishaaa" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/prathisha-v-r-086781338" target="_blank">LinkedIn</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Prathisha V R | Cyber Security Portfolio</p>
+  </footer>
+
+</body>
+</html>
